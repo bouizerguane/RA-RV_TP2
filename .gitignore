@@ -1,0 +1,18 @@
+# Unity
+Library/
+Temp/
+Obj/
+Logs/
+MemoryCaptures/
+UserSettings/
+Build/
+
+# Visual Studio cache
+.vs/
+
+# Autres fichiers
+*.csproj
+*.sln
+*.user
+*.pidb
+*.booproj
